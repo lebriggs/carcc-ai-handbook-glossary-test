@@ -22,7 +22,7 @@ and costs.
   clinical notes. Run benchmarks to compare its performance against
   [BioBERT](https://academic.oup.com/bioinformatics/article/36/4/1234/5566506)
   or [ClinicalBERT](https://huggingface.co/medicalai/ClinicalBERT) using the
-  same test dataset (e.g. the i2b2 benchmark dataset). Evaluate precision,
+  same test set (e.g. the i2b2 benchmark dataset). Evaluate precision,
   recall, F1-score, inference latency, and throughput using identical hardware
   and software configurations.
 * **Quality control**: The new model needs to be assessed for its robustness and

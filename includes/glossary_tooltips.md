@@ -1,5 +1,5 @@
 <!--
-Generated: Oct 23, 2026
+Generated: Dec 2, 2026
 
 Glossary behavior for terms listed in this file:
 Terms are matched wherever they appear in the handbook.
@@ -104,6 +104,10 @@ Do not manually edit this file.
 
 *[calibration plots]: A plot used to assess how closely a model’s predicted probabilities correspond to observed outcomes. [...]
 
+*[CARE]: Guiding principles for Indigenous data governance that emphasize Collective Benefit, Authority to Control, Responsibility, and Ethics (CARE). [...]
+
+*[care]: Guiding principles for Indigenous data governance that emphasize Collective Benefit, Authority to Control, Responsibility, and Ethics (CARE). [...]
+
 *[Categorical data]: Data representing distinct categories, groups or labels, such as species, departments, or experimental conditions.
 
 *[categorical data]: Data representing distinct categories, groups or labels, such as species, departments, or experimental conditions.
@@ -190,6 +194,8 @@ Do not manually edit this file.
 
 *[Data masking]: Concealing sensitive values while preserving enough structure for a permitted use.
 
+*[data masking]: Concealing sensitive values while preserving enough structure for a permitted use.
+
 *[Data pipeline]: A sequence of automated or semi-automated steps that moves and transforms data from its source to its destination or analysis-ready form.
 
 *[data pipeline]: A sequence of automated or semi-automated steps that moves and transforms data from its source to its destination or analysis-ready form.
@@ -200,6 +206,12 @@ Do not manually edit this file.
 
 *[data preparation]: The process of acquiring, cleaning, transforming, exploring, and curating raw data for analysis or machine learning.
 
+*[Data privacy]: Protecting information about individuals from inappropriate identification, disclosure, or use during data collection, analysis, and sharing. [...]
+
+*[Data Privacy]: Protecting information about individuals from inappropriate identification, disclosure, or use during data collection, analysis, and sharing. [...]
+
+*[data privacy]: Protecting information about individuals from inappropriate identification, disclosure, or use during data collection, analysis, and sharing. [...]
+
 *[Data provenance]: The documented history of data, including its origins, transformations, and movements throughout its lifecycle. [...]
 
 *[data provenance]: The documented history of data, including its origins, transformations, and movements throughout its lifecycle. [...]
@@ -207,6 +219,8 @@ Do not manually edit this file.
 *[Data quality]: The degree to which data is relevant, accurate, complete, consistent, reliable, valid, and usable for its intended purpose.
 
 *[data quality]: The degree to which data is relevant, accurate, complete, consistent, reliable, valid, and usable for its intended purpose.
+
+*[Data reuse]: Using existing data, originally collected for another purpose, to answer new research questions or conduct additional analyses. [...]
 
 *[Data transformation]: Changing the structure, representation, scale, or content of data so that it can be analyzed or processed more effectively.
 
@@ -223,6 +237,16 @@ Do not manually edit this file.
 *[Data Version Control]: The practice of tracking and managing changes to datasets over time so that specific versions can be identified, compared, and restored.
 
 *[data version control]: The practice of tracking and managing changes to datasets over time so that specific versions can be identified, compared, and restored.
+
+*[Data visualization]: Representing data graphically through charts, plots, and other visual formats to explore patterns, identify relationships, and communicate findings.
+
+*[Dataset]: A collection of related data assembled for analysis, machine learning, or other research purposes. [...]
+
+*[dataset]: A collection of related data assembled for analysis, machine learning, or other research purposes. [...]
+
+*[Datasets]: A collection of related data assembled for analysis, machine learning, or other research purposes. [...]
+
+*[datasets]: A collection of related data assembled for analysis, machine learning, or other research purposes. [...]
 
 *[Datasheet]: Structured documentation describing a dataset’s origin, composition, collection methods, intended uses, limitations, and maintenance. [...]
 
@@ -272,7 +296,7 @@ Do not manually edit this file.
 
 *[duplicates]: Two or more records that represent the same observation or entity.
 
-*[DVC]: [Data Version Control](https://dvc.org/) (DVC) is an open-source software tool for tracking datasets, data transformations, and machine learning artifacts alongside code.
+*[DVC]: DVC is an open-source software tool for tracking datasets, data transformations, and machine learning artifacts alongside code.
 
 *[Early stopping]: Ending a training run once performance on the validation set stops improving. [...]
 
@@ -281,6 +305,10 @@ Do not manually edit this file.
 *[Edge case]: An unusual, extreme, or boundary situation that may expose weaknesses in a data-processing or analysis workflow.
 
 *[edge cases]: An unusual, extreme, or boundary situation that may expose weaknesses in a data-processing or analysis workflow.
+
+*[Encryption]: Converting readable data into an encoded form that requires a cryptographic key to restore it. [...]
+
+*[encryption]: Converting readable data into an encoded form that requires a cryptographic key to restore it. [...]
 
 *[Encryption at rest]: Protecting stored data through encryption.
 
@@ -312,7 +340,7 @@ Do not manually edit this file.
 
 *[Exploratory Data Analysis]: Exploratory data analysis (EDA) involves examining and visualizing data to understand distributions, patterns, relationships, anomalies, and potential problems before formal modeling.
 
-*[FAIR principles]: Guiding principles for making research outputs, including data and related metadata, Findable, Accessible, Interoperable, and Reusable. [...]
+*[FAIR principles]: Guiding principles for making research outputs, including data and related metadata, Findable, Accessible, Interoperable, and Reusable (FAIR). [...]
 
 *[Fairness assessment]: The evaluation of whether a machine learning or AI model’s outcomes meet fairness criteria appropriate to its intended context. [...]
 
@@ -412,6 +440,8 @@ Do not manually edit this file.
 
 *[Indexing]: Creating an efficient lookup structure or identifier to improve data access, searches, or queries.
 
+*[indexing]: Creating an efficient lookup structure or identifier to improve data access, searches, or queries.
+
 *[Indigenous data governance]: The principle and practice that Indigenous peoples hold authority over data about their communities, territories, and knowledge, including how it is collected, used, and shared. [...]
 
 *[Indigenous data sovereignty]: The principle that Indigenous peoples and nations have authority over the collection, ownership, governance, use, and sharing of data about their communities, lands, and resources.
@@ -484,7 +514,9 @@ Do not manually edit this file.
 
 *[mixed data]: A dataset containing multiple data types, such as numerical, categorical, text, image, or time-series information.
 
-*[Mixed-precision training]: Training that represents some values at lower numerical precision in order to reduce memory use and speed up computation. [...]
+*[Mixed precision training]: Training that represents some values at lower numerical precision in order to reduce memory use and speed up computation. [...]
+
+*[mixed precision training]: Training that represents some values at lower numerical precision in order to reduce memory use and speed up computation. [...]
 
 *[Model architecture]: The structural design of a model, including the types of layers it uses and how they are connected. [...]
 
@@ -530,6 +562,10 @@ Do not manually edit this file.
 
 *[model serving]: Making a trained AI model available for inference. [...]
 
+*[Model training]: The process of adjusting a model's parameters using data so that it learns patterns and can perform tasks. [...]
+
+*[model training]: The process of adjusting a model's parameters using data so that it learns patterns and can perform tasks. [...]
+
 *[Model weights]: Numerical values learned during training that help determine how a model processes inputs and produces outputs. [...]
 
 *[model weights]: Numerical values learned during training that help determine how a model processes inputs and produces outputs. [...]
@@ -554,6 +590,8 @@ Do not manually edit this file.
 
 *[normalization]: Rescaling or restructuring data to make values more comparable or to meet the assumptions of a particular method.
 
+*[Normalize]: Rescaling or restructuring data to make values more comparable or to meet the assumptions of a particular method.
+
 *[Numerical data]: Data represented as numbers, such as measurements, counts, or continuous values.
 
 *[Object store]: A storage system that manages data as objects, typically containing data, metadata, and a unique identifier rather than a traditional hierarchical file path.
@@ -567,6 +605,8 @@ Do not manually edit this file.
 *[Objective & key results]: A goal-setting method that pairs a stated objective with a small number of measurable results used to track progress toward it. [...]
 
 *[Objective & Key Results]: A goal-setting method that pairs a stated objective with a small number of measurable results used to track progress toward it. [...]
+
+*[OCAP®]: The principles of Ownership, Control, Access, and Possession (OCAP®) assert that First Nations in Canada own and control their data. [...]
 
 *[Open-weight model]: A model whose trained weights are published so that others can download, inspect, and adapt them. [...]
 
@@ -752,6 +792,8 @@ Do not manually edit this file.
 
 *[test set]: A separate portion of a dataset reserved for evaluating a model's final performance on data not used for training or tuning. [...]
 
+*[test sets]: A separate portion of a dataset reserved for evaluating a model's final performance on data not used for training or tuning. [...]
+
 *[Text tokenization]: Splitting text into smaller units—such as words, subwords, or characters—for processing by language models or other NLP systems.
 
 *[text tokenization]: Splitting text into smaller units—such as words, subwords, or characters—for processing by language models or other NLP systems.
@@ -785,6 +827,8 @@ Do not manually edit this file.
 *[Validation set]: A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. [...]
 
 *[validation set]: A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. [...]
+
+*[validation sets]: A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. [...]
 
 *[Version control]: A system for tracking changes to code, data, configuration, and other project files over time so that specific versions can be identified and restored. [...]
 
