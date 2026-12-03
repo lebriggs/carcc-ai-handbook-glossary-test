@@ -1,4 +1,4 @@
-# Generated: Oct 23, 2026
+# Generated: Dec 2, 2026
 #
 # Term variants (or stemming) used when generating glossary tooltips.
 # The first item on each line is the canonical term from glossary.md.
@@ -27,6 +27,7 @@ Benchmarking | benchmarking
 Bias | bias | Biases | biases
 Bottleneck | bottleneck | bottlenecks
 Calibration plot | calibration plots
+CARE | care
 Categorical data | categorical data
 Cloud egress | cloud egress
 Community governance | community governance
@@ -44,13 +45,16 @@ Data augmentation | data augmentation
 Data cleaning | Data Cleaning
 Data distribution | data distributions
 Data management plan | data management plan
+Data masking | data masking
 Data pipeline | data pipeline | data pipelines
 Data preparation | data preparation
+Data privacy | Data Privacy | data privacy
 Data provenance | data provenance
 Data quality | data quality
 Data transformation | data transformations
 Data type | data types
 Data version control | Data Version Control | data version control
+Dataset | dataset | Datasets | datasets
 Datasheet | datasheet | Datasheets | datasheets
 Deployment | deployment | deployments
 Differential privacy | differential privacy
@@ -61,6 +65,7 @@ DUA | DUAs
 Duplicate | duplicates
 Early stopping | early stopping
 Edge case | edge cases
+Encryption | encryption
 Encryption at rest | encryption at rest
 Encryption in transit | encryption in transit
 Encryption in use | encryption in use
@@ -83,6 +88,7 @@ Hybrid infrastructure | hybrid infrastructure
 Hyperparameter | hyperparameter | hyperparameters
 IDE | IDEs
 Identifier | identifier | identifiers
+Indexing | indexing
 Indigenous data sovereignty | Indigenous Data Sovereignty
 Inference | inference
 Interoperability | interoperability
@@ -97,6 +103,7 @@ Maintainability | maintainability
 Metadata | metadata
 Missing value | missing values
 Mixed data | mixed data
+Mixed precision training | mixed precision training
 Model architecture | model architecture | model architectures
 Model card | Model Card | model card | Model Cards | model cards
 Model evaluation | Model Evaluation | model evaluations
@@ -104,10 +111,11 @@ Model parameters | model parameters
 Model performance | Model Performance | model performance
 Model repository | Model repositories | model repository
 Model serving | model serving
+Model training | model training
 Model weights | model weights
 Multicollinearity | multicollinearity
 Multimodal model | Multimodal models | multimodal models
-Normalization | normalization
+Normalization | normalization | Normalize
 Object store | object store | Object stores | object stores
 Objective & key results | Objective & Key Results
 Open-weight model | Open-weight models
@@ -145,7 +153,7 @@ Success criteria | success criteria
 Support model | support model
 Synthetic data | synthetic data
 Technical feasibility | technical feasibility
-Test set | test set
+Test set | test set | test sets
 Text tokenization | text tokenization
 tidyverse | Tidyverse
 Time-series data | time-series data
@@ -153,5 +161,5 @@ Tracked transformation | tracked transformations
 Training set | training set
 Transformer | transformer | Transformers
 Underfitting | underfitting
-Validation set | validation set
+Validation set | validation set | validation sets
 Version control | version control

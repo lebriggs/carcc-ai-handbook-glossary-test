@@ -5,3 +5,4 @@
 # Pattern: Canonical term | variant | another variant
 #
 Epoch | Epochs | epoch | epochs
+Normalization | Normalize | normalize

@@ -31,7 +31,7 @@ Link to my favourite: [ARX For Fun And Profit](https://youtu.be/QDia3e12czc)
     | --- | --- | --- |
     | Exciting content. | More exciting content. | spaCy can have a link. |
 
-11. Add an **exclusion** test for glossary headings and self-links. Headings should stay unlinked. In Data management plan, its own name should stay plain text. In DVC, the software name should link to its external website, not the Data version control glossary entry.
+11. Add an **exclusion** test for glossary headings and self-links. Tap the data management plan entry to visit the glossary page. The heading and the words “data management plan” in the first sentence should both appear as plain text, with no link or tooltip.
 
 12. Add an **exclusion** test for reference footnotes. Checks that glossary terms in reference footnotes receive neither tooltips nor glossary links.  
 Let's add two references here.[@gebruDatasheetsDatasets2021; @mitchellModelCardsModel2019]  

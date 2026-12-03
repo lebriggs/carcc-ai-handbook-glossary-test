@@ -110,6 +110,10 @@ A component or step that limits the overall speed, scale, or performance of a wo
 
 A plot used to assess how closely a model’s predicted probabilities correspond to observed outcomes. A well-calibrated model assigns probabilities that approximate how often the predicted event actually occurs.
 
+### CARE
+
+Guiding principles for Indigenous data governance that emphasize Collective Benefit, Authority to Control, Responsibility, and Ethics (CARE). Released by the Global Indigenous Data Alliance in 2019, the principles inform decisions about how Indigenous data is collected, managed, accessed, shared, and reused.
+
 ### Categorical data
 
 Data representing distinct categories, groups or labels, such as species, departments, or experimental conditions.
@@ -214,6 +218,10 @@ A sequence of automated or semi-automated steps that moves and transforms data f
 
 The process of acquiring, cleaning, transforming, exploring, and curating raw data for analysis or machine learning.
 
+### Data privacy
+
+Protecting information about individuals from inappropriate identification, disclosure, or use during data collection, analysis, and sharing. Techniques for protecting data can help reduce privacy risks, but may not eliminate them.
+
 ### Data provenance
 
 The documented history of data, including its origins, transformations, and movements throughout its lifecycle. Provenance records also capture who accessed or modified the data and how it was used. This metadata helps users assess the data’s history, authenticity, and trustworthiness.
@@ -221,6 +229,10 @@ The documented history of data, including its origins, transformations, and move
 ### Data quality
 
 The degree to which data is relevant, accurate, complete, consistent, reliable, valid, and usable for its intended purpose.
+
+### Data reuse
+
+Using existing data, originally collected for another purpose, to answer new research questions or conduct additional analyses. Data may be reused by the original researchers or by others who were not involved in its collection.
 
 ### Data transformation
 
@@ -237,6 +249,14 @@ Checking whether data conforms to expected formats, ranges, rules, schemas, or s
 ### Data version control
 
 The practice of tracking and managing changes to datasets over time so that specific versions can be identified, compared, and restored.
+
+### Data visualization
+
+Representing data graphically through charts, plots, and other visual formats to explore patterns, identify relationships, and communicate findings.
+
+### Dataset
+
+A collection of related data assembled for analysis, machine learning, or other research purposes. A dataset may be divided into subsets for different tasks or stages of model development.
 
 ### Datasheet
 
@@ -292,7 +312,7 @@ Two or more records that represent the same observation or entity.
 
 ### DVC
 
-[Data Version Control](https://dvc.org/) (DVC) is an open-source software tool for tracking datasets, data transformations, and machine learning artifacts alongside code.
+DVC is an open-source software tool for tracking datasets, data transformations, and machine learning artifacts alongside code.
 
 ### Early stopping
 
@@ -301,6 +321,10 @@ Ending a training run once performance on the validation set stops improving. Ea
 ### Edge case
 
 An unusual, extreme, or boundary situation that may expose weaknesses in a data-processing or analysis workflow.
+
+### Encryption
+
+Converting readable data into an encoded form that requires a cryptographic key to restore it. Encryption helps protect sensitive information from unauthorized access or disclosure during storage, transfer, or processing.
 
 ### Encryption at rest
 
@@ -336,7 +360,7 @@ Exploratory data analysis (EDA) involves examining and visualizing data to under
 
 ### FAIR principles
 
-Guiding principles for making research outputs, including data and related metadata, Findable, Accessible, Interoperable, and Reusable. FAIR is widely referenced in funder requirements and informs planning decisions about documentation, identifiers, repositories, and curation.
+Guiding principles for making research outputs, including data and related metadata, Findable, Accessible, Interoperable, and Reusable (FAIR). FAIR is widely referenced in funder requirements and informs planning decisions about documentation, identifiers, repositories, and curation.
 
 ### Fairness assessment
 
@@ -518,7 +542,7 @@ A data field for which no value was recorded, collected, or retained.
 
 A dataset containing multiple data types, such as numerical, categorical, text, image, or time-series information.
 
-### Mixed-precision training
+### Mixed precision training
 
 Training that represents some values at lower numerical precision in order to reduce memory use and speed up computation. Mixed-precision training can allow larger models or batch sizes to fit on the same hardware.
 
@@ -553,6 +577,10 @@ A managed service for publishing, discovering, and downloading trained models to
 ### Model serving
 
 Making a trained AI model available for inference. Users or applications send inputs to the model and receive predictions or results, often through an API.
+
+### Model training
+
+The process of adjusting a model's parameters using data so that it learns patterns and can perform tasks. Model training can take different forms, including pre-training on broad datasets and fine-tuning an existing model for a specific task or research domain.
 
 ### Model weights
 
@@ -593,6 +621,10 @@ A storage system that manages data as objects, typically containing data, metada
 ### Objective & key results
 
 A goal-setting method that pairs a stated objective with a small number of measurable results used to track progress toward it. OKRs are sometimes used to connect an AI project's technical milestones to broader research or institutional goals.
+
+### OCAP®
+
+The principles of Ownership, Control, Access, and Possession (OCAP®) assert that First Nations in Canada own and control their data. Developed by a National Steering Committee established by the Assembly of First Nations, the principles are now stewarded by the First Nations Information Governance Centre.
 
 ### Open-weight model
 
@@ -800,7 +832,7 @@ An assessment of whether a proposed approach can actually be carried out with th
 
 ### Test set
 
-A separate portion of a dataset reserved for evaluating a model's final performance on data not used for training or tuning. Keeping the test set separate from the training set and validation set helps ensure an independent assessment of model performance.
+A separate portion of a dataset reserved for evaluating a model's final performance on data not used for training or tuning. Keeping the test set separate from the training and validation sets helps ensure an independent assessment of model performance.
 
 ### Text tokenization
 
@@ -820,7 +852,7 @@ A documented and versioned change applied to data, such as filtering, normalizat
 
 ### Training set
 
-The portion of a dataset used to train a model by adjusting its parameters based on the examples provided. Keeping the training set separate from the validation set and test set helps prevent evaluation results from being influenced by data used to train the model.
+The portion of a dataset used to train a model by adjusting its parameters based on the examples provided. Keeping the training set separate from the validation and test sets helps prevent evaluation results from being influenced by data used to train the model.
 
 ### Transformer
 
@@ -832,7 +864,7 @@ When a model is too simple, or trained too briefly, to capture the patterns in i
 
 ### Validation set
 
-A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. Keeping the validation set separate from the training set and test set allows researchers to tune the model without using data reserved for final evaluation.
+A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. Keeping the validation set separate from the training and tests set allows researchers to tune the model without using data reserved for final evaluation.
 
 ### Version control
 
