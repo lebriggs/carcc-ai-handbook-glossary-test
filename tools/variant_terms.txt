@@ -1,4 +1,4 @@
-# Generated: Dec 2, 2026
+# Generated: Dec 10, 2026
 #
 # Term variants (or stemming) used when generating glossary tooltips.
 # The first item on each line is the canonical term from glossary.md.
@@ -153,7 +153,7 @@ Success criteria | success criteria
 Support model | support model
 Synthetic data | synthetic data
 Technical feasibility | technical feasibility
-Test set | test set | test sets
+Test set | test set
 Text tokenization | text tokenization
 tidyverse | Tidyverse
 Time-series data | time-series data
@@ -161,5 +161,5 @@ Tracked transformation | tracked transformations
 Training set | training set
 Transformer | transformer | Transformers
 Underfitting | underfitting
-Validation set | validation set | validation sets
+Validation set | validation set
 Version control | version control

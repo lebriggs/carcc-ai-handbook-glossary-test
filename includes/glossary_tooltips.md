@@ -1,5 +1,5 @@
 <!--
-Generated: Dec 2, 2026
+Generated: Dec 10, 2026
 
 Glossary behavior for terms listed in this file:
 Terms are matched wherever they appear in the handbook.
@@ -108,9 +108,9 @@ Do not manually edit this file.
 
 *[care]: Guiding principles for Indigenous data governance that emphasize Collective Benefit, Authority to Control, Responsibility, and Ethics (CARE). [...]
 
-*[Categorical data]: Data representing distinct categories, groups or labels, such as species, departments, or experimental conditions.
+*[Categorical data]: Data representing distinct categories, groups, or labels, such as species, departments, or experimental conditions.
 
-*[categorical data]: Data representing distinct categories, groups or labels, such as species, departments, or experimental conditions.
+*[categorical data]: Data representing distinct categories, groups, or labels, such as species, departments, or experimental conditions.
 
 *[Checkpointing]: Periodically saving a model's current parameters and training state to storage. [...]
 
@@ -368,11 +368,11 @@ Do not manually edit this file.
 
 *[FERPA]: The Family Educational Rights and Privacy Act (FERPA) is a U.S. [...]
 
-*[Fine-tuning]: Further training an existing pretrained AI model on additional data to adapt it to a particular task or research domain. [...]
+*[Fine-tuning]: Further training an existing pre-trained AI model on additional data to adapt it to a particular task or research domain. [...]
 
-*[Fine-Tuning]: Further training an existing pretrained AI model on additional data to adapt it to a particular task or research domain. [...]
+*[Fine-Tuning]: Further training an existing pre-trained AI model on additional data to adapt it to a particular task or research domain. [...]
 
-*[fine-tuning]: Further training an existing pretrained AI model on additional data to adapt it to a particular task or research domain. [...]
+*[fine-tuning]: Further training an existing pre-trained AI model on additional data to adapt it to a particular task or research domain. [...]
 
 *[Formatting issue]: An inconsistency in how data is represented, such as different date formats, inconsistent capitalization, or incompatible units.
 
@@ -472,7 +472,7 @@ Do not manually edit this file.
 
 *[Jupyter Notebooks]: An interactive document that combines executable code, outputs, visualizations, and explanatory text.
 
-*[Label Studio]: A tool for creating and managing labeled datasets for machine-learning projects.
+*[Label Studio]: A tool for creating and managing labeled datasets for machine learning projects.
 
 *[Labeling scheme]: A defined system for assigning labels or categories to observations, often for supervised machine learning.
 
@@ -634,7 +634,7 @@ Do not manually edit this file.
 
 *[Parallel processing]: Executing multiple computational tasks at the same time, often using multiple CPU cores or GPUs.
 
-*[PEFT]: Parameter-efficient fine-tuning (PEFT) refers to methods that adapt a pretrained model by training a small number of additional or selected parameters rather than all of them. [...]
+*[PEFT]: Parameter-efficient fine-tuning (PEFT) refers to methods that adapt a pre-trained model by training a small number of additional or selected parameters rather than all of them. [...]
 
 *[Performance profiling]: The process of measuring how a program uses computing resources, such as CPUs, GPUs, memory, and storage. [...]
 
@@ -792,8 +792,6 @@ Do not manually edit this file.
 
 *[test set]: A separate portion of a dataset reserved for evaluating a model's final performance on data not used for training or tuning. [...]
 
-*[test sets]: A separate portion of a dataset reserved for evaluating a model's final performance on data not used for training or tuning. [...]
-
 *[Text tokenization]: Splitting text into smaller units—such as words, subwords, or characters—for processing by language models or other NLP systems.
 
 *[text tokenization]: Splitting text into smaller units—such as words, subwords, or characters—for processing by language models or other NLP systems.
@@ -827,8 +825,6 @@ Do not manually edit this file.
 *[Validation set]: A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. [...]
 
 *[validation set]: A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. [...]
-
-*[validation sets]: A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. [...]
 
 *[Version control]: A system for tracking changes to code, data, configuration, and other project files over time so that specific versions can be identified and restored. [...]
 

@@ -116,7 +116,7 @@ Guiding principles for Indigenous data governance that emphasize Collective Bene
 
 ### Categorical data
 
-Data representing distinct categories, groups or labels, such as species, departments, or experimental conditions.
+Data representing distinct categories, groups, or labels, such as species, departments, or experimental conditions.
 
 ### Checkpointing
 
@@ -392,7 +392,7 @@ The Family Educational Rights and Privacy Act (FERPA) is a U.S. federal law prot
 
 ### Fine-tuning
 
-Further training an existing pretrained AI model on additional data to adapt it to a particular task or research domain. Fine-tuning may update all model parameters or only a selected subset, typically requiring fewer resources than training a model from scratch.
+Further training an existing pre-trained AI model on additional data to adapt it to a particular task or research domain. Fine-tuning may update all model parameters or only a selected subset, typically requiring fewer resources than training a model from scratch.
 
 ### Formatting issue
 
@@ -496,7 +496,7 @@ An interactive document that combines executable code, outputs, visualizations, 
 
 ### Label Studio
 
-A tool for creating and managing labeled datasets for machine-learning projects.
+A tool for creating and managing labeled datasets for machine learning projects.
 
 ### Labeling scheme
 
@@ -544,7 +544,7 @@ A dataset containing multiple data types, such as numerical, categorical, text, 
 
 ### Mixed precision training
 
-Training that represents some values at lower numerical precision in order to reduce memory use and speed up computation. Mixed-precision training can allow larger models or batch sizes to fit on the same hardware.
+Training that represents some values at lower numerical precision in order to reduce memory use and speed up computation. Mixed precision training can allow larger models or batch sizes to fit on the same hardware.
 
 ### Model architecture
 
@@ -584,7 +584,7 @@ The process of adjusting a model's parameters using data so that it learns patte
 
 ### Model weights
 
-Numerical values learned during training that help determine how a model processes inputs and produces outputs. Weights may be saved and loaded for reuse or adaptation; pretrained weights may also be obtained from a model repository.
+Numerical values learned during training that help determine how a model processes inputs and produces outputs. Weights may be saved and loaded for reuse or adaptation; pre-trained weights may also be obtained from a model repository.
 
 ### Multicollinearity
 
@@ -656,7 +656,7 @@ Executing multiple computational tasks at the same time, often using multiple CP
 
 ### PEFT
 
-Parameter-efficient fine-tuning (PEFT) refers to methods that adapt a pretrained model by training a small number of additional or selected parameters rather than all of them. PEFT substantially lowers the memory and computing resources needed to adapt large models.
+Parameter-efficient fine-tuning (PEFT) refers to methods that adapt a pre-trained model by training a small number of additional or selected parameters rather than all of them. PEFT substantially lowers the memory and computing resources needed to adapt large models.
 
 ### Performance profiling
 
@@ -832,7 +832,7 @@ An assessment of whether a proposed approach can actually be carried out with th
 
 ### Test set
 
-A separate portion of a dataset reserved for evaluating a model's final performance on data not used for training or tuning. Keeping the test set separate from the training and validation sets helps ensure an independent assessment of model performance.
+A separate portion of a dataset reserved for evaluating a model's final performance on data not used for training or tuning. Keeping the test set separate from the training set and validation set helps ensure an independent assessment of model performance.
 
 ### Text tokenization
 
@@ -852,7 +852,7 @@ A documented and versioned change applied to data, such as filtering, normalizat
 
 ### Training set
 
-The portion of a dataset used to train a model by adjusting its parameters based on the examples provided. Keeping the training set separate from the validation and test sets helps prevent evaluation results from being influenced by data used to train the model.
+The portion of a dataset used to train a model by adjusting its parameters based on the examples provided. Keeping the training set separate from the validation set and test set helps prevent evaluation results from being influenced by data used to train the model.
 
 ### Transformer
 
@@ -864,7 +864,7 @@ When a model is too simple, or trained too briefly, to capture the patterns in i
 
 ### Validation set
 
-A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. Keeping the validation set separate from the training and tests set allows researchers to tune the model without using data reserved for final evaluation.
+A separate portion of a dataset used during model development to evaluate performance and guide tuning decisions. Keeping the validation set separate from the training set and test set allows researchers to tune the model without using data reserved for final evaluation.
 
 ### Version control
 
