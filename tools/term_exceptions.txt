@@ -6,3 +6,4 @@
 #
 Epoch | Epochs | epoch | epochs
 Normalization | Normalize | normalize
+Mixed precision training | mixed-precision training
