@@ -1,5 +1,5 @@
 <!--
-Generated: Dec 10, 2026
+Generated: Dec 14, 2026
 
 Glossary behavior for terms listed in this file:
 Terms are matched wherever they appear in the handbook.
