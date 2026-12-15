@@ -1,4 +1,4 @@
-# Generated: Dec 10, 2026
+# Generated: Dec 14, 2026
 #
 # Term variants (or stemming) used when generating glossary tooltips.
 # The first item on each line is the canonical term from glossary.md.
